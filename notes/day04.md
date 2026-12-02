@@ -8,7 +8,7 @@
 ## fetch 和 pull 的区别
 
 - fetch：只下载远程更新，不改工作区
-- pull：fetch + 合并/快进
+- pull：fetch + 合并/快进的
 
 ## 远程分支
 
