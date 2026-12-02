@@ -20,7 +20,7 @@
 - [CHEATSHEET.md](CHEATSHEET.md)：常用命令速查
   
 
-## 学习原则的
+## 学习原则的是
 
 一次 commit 只做一件事；commit message 写清楚“做了什么”，不要写“update”或“修改一下”。
 ## 四天冲刺完成啊
